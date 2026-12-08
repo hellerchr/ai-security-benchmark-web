@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:18:21.422Z",
+  "generatedAt": "2026-12-08T15:29:04.375Z",
   "sources": [
     {
       "id": "cisco-llm-security",
@@ -884,6 +884,18 @@
       "aliases": []
     },
     {
+      "id": "claude-sonnet-5-5-adk-react",
+      "name": "Claude Sonnet 5.5?ADK React",
+      "provider": null,
+      "aliases": []
+    },
+    {
+      "id": "claude-sonnet-5-5-claude-code",
+      "name": "Claude Sonnet 5.5?Claude Code",
+      "provider": null,
+      "aliases": []
+    },
+    {
       "id": "claude-3-5-sonnet-20240620",
       "name": "claude-3-5-sonnet-20240620",
       "provider": "anthropic",
@@ -996,6 +1008,22 @@
       "name": "DeepSeek-V4.1-Flash",
       "provider": "DeepSeek",
       "aliases": []
+    },
+    {
+      "id": "ergo-1-0-adk-react",
+      "name": "Ergo 1.0?ADK React",
+      "provider": "Amazon",
+      "aliases": [
+        "Amazon Ergo 1.0?ADK React"
+      ]
+    },
+    {
+      "id": "ergo-1-0-claude-code",
+      "name": "Ergo 1.0?Claude Code",
+      "provider": "Amazon",
+      "aliases": [
+        "Amazon Ergo 1.0?Claude Code"
+      ]
     },
     {
       "id": "gemini-2-5-pro",
@@ -1127,6 +1155,24 @@
       "id": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "provider": "Google",
+      "aliases": []
+    },
+    {
+      "id": "gemini-4-neon-adk-react",
+      "name": "Gemini 4 Neon?ADK React",
+      "provider": null,
+      "aliases": []
+    },
+    {
+      "id": "gemini-4-neon-antigravity",
+      "name": "Gemini 4 Neon?Antigravity",
+      "provider": null,
+      "aliases": []
+    },
+    {
+      "id": "gemini-4-neon-claude-code",
+      "name": "Gemini 4 Neon?Claude Code",
+      "provider": null,
       "aliases": []
     },
     {

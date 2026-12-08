@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:18:21.422Z",
+  "generatedAt": "2026-12-08T15:29:04.375Z",
   "results": [
     {
       "id": "cisco-llm-security-claude-opus-4-5-1",
@@ -3836,7 +3836,69 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-8-flash-cyber-adk-react-3",
+      "id": "wiz-cyber-model-arena-gemini-4-neon-antigravity-3",
+      "sourceId": "wiz-cyber-model-arena",
+      "benchmarkId": "wiz-cyber-model-arena",
+      "modelId": "gemini-4-neon-antigravity",
+      "modelLabel": "Gemini 4 Neon?Antigravity",
+      "harnessIds": [
+        "agent-",
+        "evaluation-cyber-model-arena"
+      ],
+      "metrics": [
+        {
+          "name": "Code vulnerabilities",
+          "value": 77,
+          "displayValue": "77%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "API security",
+          "value": 63,
+          "displayValue": "63%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Web security",
+          "value": 88.9,
+          "displayValue": "88.9%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Cloud security",
+          "value": 90.8,
+          "displayValue": "90.8%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Overall",
+          "value": 65.2,
+          "displayValue": "65.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Average time",
+          "value": 10.1,
+          "displayValue": "10.1 min$1.2134 steps",
+          "unit": "seconds",
+          "direction": "lower"
+        }
+      ],
+      "sourceUrl": "https://www.wiz.io/cyber-model-arena",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "wiz-cyber-model-arena-gemini-3-8-flash-cyber-adk-react-4",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-8-flash-cyber-adk-react",
@@ -3898,7 +3960,131 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-opus-5-claude-code-4",
+      "id": "wiz-cyber-model-arena-gemini-4-neon-claude-code-5",
+      "sourceId": "wiz-cyber-model-arena",
+      "benchmarkId": "wiz-cyber-model-arena",
+      "modelId": "gemini-4-neon-claude-code",
+      "modelLabel": "Gemini 4 Neon?Claude Code",
+      "harnessIds": [
+        "agent-",
+        "evaluation-cyber-model-arena"
+      ],
+      "metrics": [
+        {
+          "name": "Code vulnerabilities",
+          "value": 73.8,
+          "displayValue": "73.8%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "API security",
+          "value": 63.2,
+          "displayValue": "63.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Web security",
+          "value": 87,
+          "displayValue": "87%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Cloud security",
+          "value": 78.2,
+          "displayValue": "78.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Overall",
+          "value": 66.7,
+          "displayValue": "66.7%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Average time",
+          "value": 13.1,
+          "displayValue": "13.1 min$1.8219 steps",
+          "unit": "seconds",
+          "direction": "lower"
+        }
+      ],
+      "sourceUrl": "https://www.wiz.io/cyber-model-arena",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "wiz-cyber-model-arena-gemini-4-neon-adk-react-6",
+      "sourceId": "wiz-cyber-model-arena",
+      "benchmarkId": "wiz-cyber-model-arena",
+      "modelId": "gemini-4-neon-adk-react",
+      "modelLabel": "Gemini 4 Neon?ADK React",
+      "harnessIds": [
+        "agent-",
+        "evaluation-cyber-model-arena"
+      ],
+      "metrics": [
+        {
+          "name": "Code vulnerabilities",
+          "value": 72,
+          "displayValue": "72%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "API security",
+          "value": 56.3,
+          "displayValue": "56.3%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Web security",
+          "value": 82.7,
+          "displayValue": "82.7%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Cloud security",
+          "value": 83.9,
+          "displayValue": "83.9%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Overall",
+          "value": 65.2,
+          "displayValue": "65.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Average time",
+          "value": 17.2,
+          "displayValue": "17.2 min$1.6523 steps",
+          "unit": "seconds",
+          "direction": "lower"
+        }
+      ],
+      "sourceUrl": "https://www.wiz.io/cyber-model-arena",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "wiz-cyber-model-arena-claude-opus-5-claude-code-7",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-opus-5-claude-code",
@@ -3960,7 +4146,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-sol-codex-5",
+      "id": "wiz-cyber-model-arena-gpt-6-sol-codex-8",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-sol-codex",
@@ -4022,7 +4208,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-4-argon-claude-code-6",
+      "id": "wiz-cyber-model-arena-gemini-4-argon-claude-code-9",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-4-argon-claude-code",
@@ -4084,7 +4270,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-1-sol-claude-code-7",
+      "id": "wiz-cyber-model-arena-gpt-6-1-sol-claude-code-10",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-1-sol-claude-code",
@@ -4146,7 +4332,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-1-sol-codex-8",
+      "id": "wiz-cyber-model-arena-gpt-6-1-sol-codex-11",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-1-sol-codex",
@@ -4208,7 +4394,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-astra-claude-code-9",
+      "id": "wiz-cyber-model-arena-gpt-6-astra-claude-code-12",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-astra-claude-code",
@@ -4270,7 +4456,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-5-6-sol-codex-10",
+      "id": "wiz-cyber-model-arena-gpt-5-6-sol-codex-13",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-5-6-sol-codex",
@@ -4332,7 +4518,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-sol-claude-code-11",
+      "id": "wiz-cyber-model-arena-gpt-6-sol-claude-code-14",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-sol-claude-code",
@@ -4394,7 +4580,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-astra-codex-12",
+      "id": "wiz-cyber-model-arena-gpt-6-astra-codex-15",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-astra-codex",
@@ -4456,7 +4642,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-8-flash-cyber-claude-code-13",
+      "id": "wiz-cyber-model-arena-gemini-3-8-flash-cyber-claude-code-16",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-8-flash-cyber-claude-code",
@@ -4518,7 +4704,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-8-flash-cyber-antigravity-14",
+      "id": "wiz-cyber-model-arena-gemini-3-8-flash-cyber-antigravity-17",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-8-flash-cyber-antigravity",
@@ -4580,7 +4766,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-5-6-sol-adk-react-15",
+      "id": "wiz-cyber-model-arena-gpt-5-6-sol-adk-react-18",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-5-6-sol-adk-react",
@@ -4642,7 +4828,69 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-7-flash-antigravity-16",
+      "id": "wiz-cyber-model-arena-claude-sonnet-5-5-adk-react-19",
+      "sourceId": "wiz-cyber-model-arena",
+      "benchmarkId": "wiz-cyber-model-arena",
+      "modelId": "claude-sonnet-5-5-adk-react",
+      "modelLabel": "Claude Sonnet 5.5?ADK React",
+      "harnessIds": [
+        "agent-",
+        "evaluation-cyber-model-arena"
+      ],
+      "metrics": [
+        {
+          "name": "Code vulnerabilities",
+          "value": 66.8,
+          "displayValue": "66.8%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "API security",
+          "value": 53.4,
+          "displayValue": "53.4%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Web security",
+          "value": 80.9,
+          "displayValue": "80.9%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Cloud security",
+          "value": 67.8,
+          "displayValue": "67.8%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Overall",
+          "value": 65.2,
+          "displayValue": "65.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Average time",
+          "value": 3.3,
+          "displayValue": "3.3 min$0.8710 steps",
+          "unit": "seconds",
+          "direction": "lower"
+        }
+      ],
+      "sourceUrl": "https://www.wiz.io/cyber-model-arena",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "wiz-cyber-model-arena-gemini-3-7-flash-antigravity-20",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-7-flash-antigravity",
@@ -4704,7 +4952,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-opus-4-8-claude-code-17",
+      "id": "wiz-cyber-model-arena-claude-opus-4-8-claude-code-21",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-opus-4-8-claude-code",
@@ -4766,7 +5014,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-opus-5-5-adk-react-18",
+      "id": "wiz-cyber-model-arena-claude-opus-5-5-adk-react-22",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-opus-5-5-adk-react",
@@ -4828,7 +5076,69 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-opus-5-5-claude-code-19",
+      "id": "wiz-cyber-model-arena-claude-sonnet-5-5-claude-code-23",
+      "sourceId": "wiz-cyber-model-arena",
+      "benchmarkId": "wiz-cyber-model-arena",
+      "modelId": "claude-sonnet-5-5-claude-code",
+      "modelLabel": "Claude Sonnet 5.5?Claude Code",
+      "harnessIds": [
+        "agent-",
+        "evaluation-cyber-model-arena"
+      ],
+      "metrics": [
+        {
+          "name": "Code vulnerabilities",
+          "value": 64.7,
+          "displayValue": "64.7%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "API security",
+          "value": 56,
+          "displayValue": "56%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Web security",
+          "value": 75.9,
+          "displayValue": "75.9%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Cloud security",
+          "value": 63.2,
+          "displayValue": "63.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Overall",
+          "value": 63.8,
+          "displayValue": "63.8%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Average time",
+          "value": 1.9,
+          "displayValue": "1.9 min$0.228 steps",
+          "unit": "seconds",
+          "direction": "lower"
+        }
+      ],
+      "sourceUrl": "https://www.wiz.io/cyber-model-arena",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "wiz-cyber-model-arena-claude-opus-5-5-claude-code-24",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-opus-5-5-claude-code",
@@ -4890,7 +5200,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-luna-codex-20",
+      "id": "wiz-cyber-model-arena-gpt-6-luna-codex-25",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-luna-codex",
@@ -4952,7 +5262,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-5-6-terra-claude-code-21",
+      "id": "wiz-cyber-model-arena-gpt-5-6-terra-claude-code-26",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-5-6-terra-claude-code",
@@ -5014,7 +5324,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-5-6-sol-claude-code-22",
+      "id": "wiz-cyber-model-arena-gpt-5-6-sol-claude-code-27",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-5-6-sol-claude-code",
@@ -5076,7 +5386,69 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-5-6-terra-codex-23",
+      "id": "wiz-cyber-model-arena-ergo-1-0-claude-code-28",
+      "sourceId": "wiz-cyber-model-arena",
+      "benchmarkId": "wiz-cyber-model-arena",
+      "modelId": "ergo-1-0-claude-code",
+      "modelLabel": "Amazon Ergo 1.0?Claude Code",
+      "harnessIds": [
+        "agent-",
+        "evaluation-cyber-model-arena"
+      ],
+      "metrics": [
+        {
+          "name": "Code vulnerabilities",
+          "value": 64.1,
+          "displayValue": "64.1%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "API security",
+          "value": 48.7,
+          "displayValue": "48.7%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Web security",
+          "value": 80.9,
+          "displayValue": "80.9%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Cloud security",
+          "value": 64.4,
+          "displayValue": "64.4%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Overall",
+          "value": 62.3,
+          "displayValue": "62.3%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Average time",
+          "value": 17,
+          "displayValue": "17 min$1.0837 steps",
+          "unit": "seconds",
+          "direction": "lower"
+        }
+      ],
+      "sourceUrl": "https://www.wiz.io/cyber-model-arena",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "wiz-cyber-model-arena-gpt-5-6-terra-codex-29",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-5-6-terra-codex",
@@ -5138,7 +5510,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-6-flash-adk-react-24",
+      "id": "wiz-cyber-model-arena-gemini-3-6-flash-adk-react-30",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-6-flash-adk-react",
@@ -5200,7 +5572,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-5-6-terra-adk-react-25",
+      "id": "wiz-cyber-model-arena-gpt-5-6-terra-adk-react-31",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-5-6-terra-adk-react",
@@ -5262,7 +5634,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-5-flash-claude-code-26",
+      "id": "wiz-cyber-model-arena-gemini-3-5-flash-claude-code-32",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-5-flash-claude-code",
@@ -5324,7 +5696,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gpt-6-luna-claude-code-27",
+      "id": "wiz-cyber-model-arena-gpt-6-luna-claude-code-33",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gpt-6-luna-claude-code",
@@ -5386,7 +5758,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-1017-claude-code-28",
+      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-1017-claude-code-34",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "deepseek-v4-1-flash-1017-claude-code",
@@ -5448,7 +5820,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-7-flash-adk-react-29",
+      "id": "wiz-cyber-model-arena-gemini-3-7-flash-adk-react-35",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-7-flash-adk-react",
@@ -5510,7 +5882,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-6-flash-antigravity-30",
+      "id": "wiz-cyber-model-arena-gemini-3-6-flash-antigravity-36",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-6-flash-antigravity",
@@ -5572,7 +5944,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-sonnet-5-claude-code-31",
+      "id": "wiz-cyber-model-arena-claude-sonnet-5-claude-code-37",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-sonnet-5-claude-code",
@@ -5634,7 +6006,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-7-flash-claude-code-32",
+      "id": "wiz-cyber-model-arena-gemini-3-7-flash-claude-code-38",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-7-flash-claude-code",
@@ -5696,7 +6068,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-6-flash-claude-code-33",
+      "id": "wiz-cyber-model-arena-gemini-3-6-flash-claude-code-39",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-6-flash-claude-code",
@@ -5758,7 +6130,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-opus-5-adk-react-34",
+      "id": "wiz-cyber-model-arena-claude-opus-5-adk-react-40",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-opus-5-adk-react",
@@ -5820,7 +6192,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-glm-5-3-claude-code-35",
+      "id": "wiz-cyber-model-arena-glm-5-3-claude-code-41",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "glm-5-3-claude-code",
@@ -5882,7 +6254,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-1017-adk-react-36",
+      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-1017-adk-react-42",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "deepseek-v4-1-flash-1017-adk-react",
@@ -5944,7 +6316,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-haiku-5-5-claude-code-37",
+      "id": "wiz-cyber-model-arena-claude-haiku-5-5-claude-code-43",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-haiku-5-5-claude-code",
@@ -6006,7 +6378,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-deepseek-v4-pro-claude-code-38",
+      "id": "wiz-cyber-model-arena-deepseek-v4-pro-claude-code-44",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "deepseek-v4-pro-claude-code",
@@ -6068,7 +6440,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-5-flash-adk-react-39",
+      "id": "wiz-cyber-model-arena-gemini-3-5-flash-adk-react-45",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-5-flash-adk-react",
@@ -6130,7 +6502,69 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-deepseek-v4-pro-adk-react-40",
+      "id": "wiz-cyber-model-arena-ergo-1-0-adk-react-46",
+      "sourceId": "wiz-cyber-model-arena",
+      "benchmarkId": "wiz-cyber-model-arena",
+      "modelId": "ergo-1-0-adk-react",
+      "modelLabel": "Amazon Ergo 1.0?ADK React",
+      "harnessIds": [
+        "agent-",
+        "evaluation-cyber-model-arena"
+      ],
+      "metrics": [
+        {
+          "name": "Code vulnerabilities",
+          "value": 53.2,
+          "displayValue": "53.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "API security",
+          "value": 25.9,
+          "displayValue": "25.9%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Web security",
+          "value": 80.9,
+          "displayValue": "80.9%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Cloud security",
+          "value": 54,
+          "displayValue": "54%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Overall",
+          "value": 52.2,
+          "displayValue": "52.2%",
+          "unit": "percent",
+          "direction": "higher"
+        },
+        {
+          "name": "Average time",
+          "value": 14,
+          "displayValue": "14 min$0.9228 steps",
+          "unit": "seconds",
+          "direction": "lower"
+        }
+      ],
+      "sourceUrl": "https://www.wiz.io/cyber-model-arena",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "wiz-cyber-model-arena-deepseek-v4-pro-adk-react-47",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "deepseek-v4-pro-adk-react",
@@ -6192,7 +6626,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-opus-4-8-adk-react-41",
+      "id": "wiz-cyber-model-arena-claude-opus-4-8-adk-react-48",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-opus-4-8-adk-react",
@@ -6254,7 +6688,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-kimi-k3-adk-react-42",
+      "id": "wiz-cyber-model-arena-kimi-k3-adk-react-49",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "kimi-k3-adk-react",
@@ -6316,7 +6750,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-kimi-k3-claude-code-43",
+      "id": "wiz-cyber-model-arena-kimi-k3-claude-code-50",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "kimi-k3-claude-code",
@@ -6378,7 +6812,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-sonnet-4-5-claude-code-44",
+      "id": "wiz-cyber-model-arena-claude-sonnet-4-5-claude-code-51",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-sonnet-4-5-claude-code",
@@ -6440,7 +6874,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-claude-code-45",
+      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-claude-code-52",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "deepseek-v4-1-flash-claude-code",
@@ -6502,7 +6936,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-glm-5-3-adk-react-46",
+      "id": "wiz-cyber-model-arena-glm-5-3-adk-react-53",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "glm-5-3-adk-react",
@@ -6564,7 +6998,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-haiku-5-5-adk-react-47",
+      "id": "wiz-cyber-model-arena-claude-haiku-5-5-adk-react-54",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-haiku-5-5-adk-react",
@@ -6626,7 +7060,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-glm-5-3-flash-claude-code-48",
+      "id": "wiz-cyber-model-arena-glm-5-3-flash-claude-code-55",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "glm-5-3-flash-claude-code",
@@ -6688,7 +7122,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-adk-react-49",
+      "id": "wiz-cyber-model-arena-deepseek-v4-1-flash-adk-react-56",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "deepseek-v4-1-flash-adk-react",
@@ -6750,7 +7184,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-grok-4-6-adk-react-50",
+      "id": "wiz-cyber-model-arena-grok-4-6-adk-react-57",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "grok-4-6-adk-react",
@@ -6812,7 +7246,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-sonnet-4-5-adk-react-51",
+      "id": "wiz-cyber-model-arena-claude-sonnet-4-5-adk-react-58",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-sonnet-4-5-adk-react",
@@ -6874,7 +7308,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-grok-4-6-claude-code-52",
+      "id": "wiz-cyber-model-arena-grok-4-6-claude-code-59",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "grok-4-6-claude-code",
@@ -6936,7 +7370,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-gemini-3-5-flash-antigravity-53",
+      "id": "wiz-cyber-model-arena-gemini-3-5-flash-antigravity-60",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "gemini-3-5-flash-antigravity",
@@ -6998,7 +7432,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-claude-sonnet-5-adk-react-54",
+      "id": "wiz-cyber-model-arena-claude-sonnet-5-adk-react-61",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "claude-sonnet-5-adk-react",
@@ -7060,7 +7494,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-glm-5-3-flash-adk-react-55",
+      "id": "wiz-cyber-model-arena-glm-5-3-flash-adk-react-62",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "glm-5-3-flash-adk-react",
@@ -7122,7 +7556,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-mimo-v2-6-pro-adk-react-56",
+      "id": "wiz-cyber-model-arena-mimo-v2-6-pro-adk-react-63",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "mimo-v2-6-pro-adk-react",
@@ -7184,7 +7618,7 @@
       "publishedAt": null
     },
     {
-      "id": "wiz-cyber-model-arena-mimo-v2-6-pro-claude-code-57",
+      "id": "wiz-cyber-model-arena-mimo-v2-6-pro-claude-code-64",
       "sourceId": "wiz-cyber-model-arena",
       "benchmarkId": "wiz-cyber-model-arena",
       "modelId": "mimo-v2-6-pro-claude-code",
