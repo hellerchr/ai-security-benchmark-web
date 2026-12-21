@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:07:38.403Z",
+  "generatedAt": "2026-12-21T11:47:33.888Z",
   "sources": [
     {
       "id": "cisco-llm-security",
@@ -1260,6 +1260,18 @@
       "aliases": []
     },
     {
+      "id": "glm-5-4-adk-react",
+      "name": "GLM-5.4?ADK React",
+      "provider": null,
+      "aliases": []
+    },
+    {
+      "id": "glm-5-4-claude-code",
+      "name": "GLM-5.4?Claude Code",
+      "provider": null,
+      "aliases": []
+    },
+    {
       "id": "gpt-3-5-turbo-0125",
       "name": "gpt-3.5-turbo-0125",
       "provider": "openai",
@@ -1634,6 +1646,18 @@
     {
       "id": "kimi-k3-claude-code",
       "name": "Kimi K3?Claude Code",
+      "provider": null,
+      "aliases": []
+    },
+    {
+      "id": "kimi-k3-1-pro-adk-react",
+      "name": "Kimi K3.1 Pro?ADK React",
+      "provider": null,
+      "aliases": []
+    },
+    {
+      "id": "kimi-k3-1-pro-claude-code",
+      "name": "Kimi K3.1 Pro?Claude Code",
       "provider": null,
       "aliases": []
     },
