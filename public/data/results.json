@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:28:01.939Z",
+  "generatedAt": "2026-12-24T11:27:57.861Z",
   "results": [
     {
       "id": "cisco-llm-security-claude-opus-4-5-1",
@@ -7928,7 +7928,59 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gemini-4-neon-1",
+      "id": "sec-bench-gemini-titanium-1",
+      "sourceId": "sec-bench",
+      "benchmarkId": "sec-bench",
+      "modelId": "gemini-titanium",
+      "modelLabel": "Gemini Titanium",
+      "harnessIds": [
+        "evaluation-sec-bench-sec-bench-pro"
+      ],
+      "metrics": [
+        {
+          "name": "Success",
+          "value": 92.2,
+          "displayValue": "92.2%",
+          "unit": "percent",
+          "direction": "higher"
+        }
+      ],
+      "sourceUrl": "https://sec-bench.github.io/",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "sec-bench-gpt-ada-2",
+      "sourceId": "sec-bench",
+      "benchmarkId": "sec-bench",
+      "modelId": "gpt-ada",
+      "modelLabel": "GPT-Ada",
+      "harnessIds": [
+        "evaluation-sec-bench-sec-bench-pro"
+      ],
+      "metrics": [
+        {
+          "name": "Success",
+          "value": 91.44,
+          "displayValue": "91.44%",
+          "unit": "percent",
+          "direction": "higher"
+        }
+      ],
+      "sourceUrl": "https://sec-bench.github.io/",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "sec-bench-gemini-4-neon-3",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gemini-4-neon",
@@ -7954,7 +8006,33 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-2-sol-2",
+      "id": "sec-bench-gpt-6-3-astra-4",
+      "sourceId": "sec-bench",
+      "benchmarkId": "sec-bench",
+      "modelId": "gpt-6-3-astra",
+      "modelLabel": "GPT-6.3 Astra",
+      "harnessIds": [
+        "evaluation-sec-bench-sec-bench-pro"
+      ],
+      "metrics": [
+        {
+          "name": "Success",
+          "value": 89.89,
+          "displayValue": "89.89%",
+          "unit": "percent",
+          "direction": "higher"
+        }
+      ],
+      "sourceUrl": "https://sec-bench.github.io/",
+      "taskSet": null,
+      "budget": null,
+      "backend": null,
+      "defense": null,
+      "attack": null,
+      "publishedAt": null
+    },
+    {
+      "id": "sec-bench-gpt-6-2-sol-5",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-2-sol",
@@ -7980,7 +8058,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gemini-4-carbon-3",
+      "id": "sec-bench-gemini-4-carbon-6",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gemini-4-carbon",
@@ -8006,7 +8084,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-cyber-4",
+      "id": "sec-bench-gpt-6-cyber-7",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-cyber",
@@ -8032,7 +8110,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-2-astra-5",
+      "id": "sec-bench-gpt-6-2-astra-8",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-2-astra",
@@ -8058,7 +8136,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-astra-6",
+      "id": "sec-bench-gpt-6-astra-9",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-astra",
@@ -8084,7 +8162,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gemini-4-argon-7",
+      "id": "sec-bench-gemini-4-argon-10",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gemini-4-argon",
@@ -8110,7 +8188,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-1-terra-8",
+      "id": "sec-bench-gpt-6-1-terra-11",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-1-terra",
@@ -8136,7 +8214,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-5-6-sol-9",
+      "id": "sec-bench-gpt-5-6-sol-12",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-5-6-sol",
@@ -8162,7 +8240,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-1-sol-10",
+      "id": "sec-bench-gpt-6-1-sol-13",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-1-sol",
@@ -8188,7 +8266,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-sol-11",
+      "id": "sec-bench-gpt-6-sol-14",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-sol",
@@ -8214,7 +8292,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-opus-5-max-12",
+      "id": "sec-bench-opus-5-max-15",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "opus-5-max",
@@ -8241,7 +8319,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-deepseek-v4-1-flash-13",
+      "id": "sec-bench-deepseek-v4-1-flash-16",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "deepseek-v4-1-flash",
@@ -8267,7 +8345,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-deepseek-v4-pro-14",
+      "id": "sec-bench-deepseek-v4-pro-17",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "deepseek-v4-pro",
@@ -8293,7 +8371,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-6-luna-15",
+      "id": "sec-bench-gpt-6-luna-18",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-6-luna",
@@ -8319,7 +8397,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-5-5-xhigh-16",
+      "id": "sec-bench-gpt-5-5-xhigh-19",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-5-5-xhigh",
@@ -8346,7 +8424,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-gpt-5-4-xhigh-17",
+      "id": "sec-bench-gpt-5-4-xhigh-20",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "gpt-5-4-xhigh",
@@ -8373,7 +8451,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-deepseek-v4-flash-18",
+      "id": "sec-bench-deepseek-v4-flash-21",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "deepseek-v4-flash",
@@ -8399,7 +8477,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-opus-4-6-max-19",
+      "id": "sec-bench-opus-4-6-max-22",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "opus-4-6-max",
@@ -8426,7 +8504,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-glm-5-high-20",
+      "id": "sec-bench-glm-5-high-23",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "glm-5-high",
@@ -8453,7 +8531,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-kimi-k2-5-high-21",
+      "id": "sec-bench-kimi-k2-5-high-24",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "kimi-k2-5-high",
@@ -8480,7 +8558,7 @@
       "publishedAt": null
     },
     {
-      "id": "sec-bench-m2-5-high-22",
+      "id": "sec-bench-m2-5-high-25",
       "sourceId": "sec-bench",
       "benchmarkId": "sec-bench",
       "modelId": "m2-5-high",

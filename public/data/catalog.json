@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:28:01.939Z",
+  "generatedAt": "2026-12-24T11:27:57.861Z",
   "sources": [
     {
       "id": "cisco-llm-security",
@@ -1176,6 +1176,12 @@
       "aliases": []
     },
     {
+      "id": "gemini-titanium",
+      "name": "Gemini Titanium",
+      "provider": "Google",
+      "aliases": []
+    },
+    {
       "id": "gemini-1-5-flash-001",
       "name": "gemini-1.5-flash-001",
       "provider": "google",
@@ -1556,6 +1562,18 @@
     {
       "id": "gpt-6-2-sol",
       "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "aliases": []
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "aliases": []
+    },
+    {
+      "id": "gpt-ada",
+      "name": "GPT-Ada",
       "provider": "OpenAI",
       "aliases": []
     },
